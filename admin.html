@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ta"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Admin – Smile Care Dental</title><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&family=Noto+Sans+Tamil:wght@400;600;700&display=swap" rel="stylesheet"><style>:root{--bg:#f3f8fb;--surf:#fff;--ink:#0f2a37;--mut:#5d7684;--pri:#0a7f9c;--pri2:#16b3b0;--acc:#ff7a45;--line:#e1ecf1;--sh:0 12px 34px rgba(10,60,80,.09);--g:linear-gradient(135deg,#0a7f9c,#16b3b0);color-scheme:light dark}
+@media(prefers-color-scheme:dark){:root{--bg:#08161c;--surf:#102630;--ink:#e8f5f9;--mut:#93b1bd;--line:#1e3b47;--sh:0 12px 34px rgba(0,0,0,.45)}}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:"Plus Jakarta Sans","Noto Sans Tamil",system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.65}
+a{color:var(--pri)}h1,h2,h3{line-height:1.2;margin:0 0 .4em;letter-spacing:-.02em}h1{font-size:clamp(2.2rem,5.2vw,3.6rem)}h2{font-size:clamp(1.6rem,3.4vw,2.3rem)}
+.wrap{max-width:1140px;margin:auto;padding:0 5%}section{padding:72px 0}.tag{display:inline-block;background:rgba(10,127,156,.12);color:var(--pri);padding:5px 14px;border-radius:99px;font-size:.82rem;font-weight:700;margin-bottom:14px}.mut{color:var(--mut)}
+.nav{position:sticky;top:0;z-index:20;backdrop-filter:blur(14px);background:color-mix(in srgb,var(--bg) 80%,transparent);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;justify-content:space-between;align-items:center;height:68px}.logo{font-weight:800;font-size:1.2rem;text-decoration:none;color:var(--ink);display:flex;gap:10px;align-items:center}
+.logo i{font-style:normal;background:var(--g);width:36px;height:36px;border-radius:11px;display:grid;place-items:center}.nav nav{display:flex;gap:22px;align-items:center}.nav nav a{text-decoration:none;color:var(--mut);font-weight:600;font-size:.93rem}.nav nav a:hover{color:var(--pri)}
+.btn{display:inline-flex;gap:8px;align-items:center;justify-content:center;background:var(--g);color:#fff!important;border:0;border-radius:12px;padding:13px 24px;font:700 1rem inherit;font-family:inherit;cursor:pointer;text-decoration:none;box-shadow:0 8px 20px rgba(10,127,156,.3);transition:.2s}.btn:hover{transform:translateY(-2px)}
+.btn.g{background:var(--surf);color:var(--pri)!important;border:1px solid var(--line);box-shadow:none}.btn.sm{padding:8px 14px;font-size:.85rem;border-radius:10px;box-shadow:none}
+.card{background:var(--surf);border:1px solid var(--line);border-radius:20px;padding:26px;box-shadow:var(--sh)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
+input,select,textarea{width:100%;padding:13px 14px;border:1.5px solid var(--line);border-radius:12px;background:var(--bg);color:var(--ink);font:inherit;margin:6px 0 16px;transition:.2s}input:focus,select:focus,textarea:focus{outline:0;border-color:var(--pri);box-shadow:0 0 0 4px rgba(10,127,156,.15)}
+label{font-size:.85rem;font-weight:700;color:var(--mut)}footer{background:#0b2530;color:#a9c5cf;padding:48px 0 24px;font-size:.92rem}footer a{color:#d7eef5;margin-right:18px;text-decoration:none}
+.msg{padding:12px 14px;border-radius:12px;margin-top:12px;font-size:.92rem}.ok{background:#d7f5e1;color:#14532d}.err{background:#fde0e0;color:#7f1d1d}
+
+body{background:var(--bg)}#login{min-height:100vh;display:grid;place-items:center;background:radial-gradient(700px 400px at 80% 0,rgba(22,179,176,.25),transparent),var(--bg);padding:20px}#login .card{width:100%;max-width:400px;padding:34px}
+.top .wrap{display:flex;justify-content:space-between;align-items:center;height:68px;max-width:1200px}.user{display:flex;gap:10px;align-items:center;font-size:.85rem}.user b{display:block;line-height:1.2}.av{width:38px;height:38px;border-radius:50%;background:var(--g);color:#fff;display:grid;place-items:center;font-weight:800}
+main{max-width:1200px;margin:auto;padding:26px 5%}.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:16px;margin-bottom:22px}.kpi{padding:20px}.kpi small{color:var(--mut);font-weight:700}.kpi b{display:block;font-size:2rem;line-height:1.2}
+.bar{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;align-items:center;margin-bottom:18px}.bar input{max-width:320px;margin:0}.tabs{display:flex;gap:8px;flex-wrap:wrap}.tabs button{border:1px solid var(--line);background:var(--surf);color:var(--mut);padding:8px 16px;border-radius:99px;font:700 .85rem inherit;font-family:inherit;cursor:pointer}.tabs button.on{background:var(--g);color:#fff;border-color:transparent}
+#list{display:grid;gap:14px}.ap{display:grid;grid-template-columns:auto 1fr auto;gap:18px;align-items:center;padding:18px 22px}.ap .av{width:50px;height:50px;font-size:1.15rem}.ap h3{font-size:1.05rem;margin:0}.meta{color:var(--mut);font-size:.88rem;display:flex;gap:14px;flex-wrap:wrap;margin-top:4px}.note{font-size:.85rem;color:var(--mut);font-style:italic;margin-top:4px}
+.badge{font-size:.72rem;font-weight:800;padding:3px 11px;border-radius:99px;text-transform:uppercase;margin-left:8px}.pending{background:#fff1d6;color:#9a5b00}.confirmed{background:#d6f0f5;color:#066178}.completed{background:#d7f5e1;color:#14532d}.cancelled{background:#fde0e0;color:#7f1d1d}
+.act{display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end;align-items:center}.act select{width:auto;margin:0;padding:8px 10px;font-size:.85rem}.b{display:inline-flex;align-items:center;gap:6px;padding:8px 13px;border-radius:10px;color:#fff;text-decoration:none;font-weight:700;font-size:.82rem;border:0;cursor:pointer;font-family:inherit}.wa{background:#25d366}.ml{background:#ea4335}.cl{background:#0a7f9c}.dl{background:#fde0e0;color:#b91c1c}
+.empty{text-align:center;padding:50px;color:var(--mut)}@media(max-width:760px){.ap{grid-template-columns:auto 1fr}.act{grid-column:1/-1;justify-content:flex-start}}#blank[hidden]{display:none!important}</style></head><body>
+<section id="login"><form id="lf" class="card"><div style="text-align:center"><div class="logo" style="justify-content:center;margin-bottom:6px"><i>🦷</i>Smile Care</div><h2 style="font-size:1.4rem">Admin Sign In</h2><p class="mut" style="margin-top:0">அங்கீகரிக்கப்பட்ட ஊழியர்களுக்கு மட்டும்</p></div>
+<div id="nmw" hidden><label>Name</label><input id="nmi" type="text" maxlength="60" autocomplete="name"></div><label>Email</label><input id="em" type="email" required autocomplete="username"><label>Password</label><input id="pw" type="password" required autocomplete="current-password"><button class="btn" id="sb" style="width:100%">Sign In</button><div id="le"></div><p style="text-align:center;margin:14px 0 0"><a href="#" id="tg" style="color:var(--pri);font-weight:600">Create new account</a></p></form></section>
+<script type="module">
+import {initializeApp} from "https://www.gstatic.com/firebasejs/13.4.0/firebase-app.js";
+import {getFirestore,doc,setDoc,serverTimestamp} from "https://www.gstatic.com/firebasejs/13.4.0/firebase-firestore.js";
+import {getAuth,signInWithEmailAndPassword,createUserWithEmailAndPassword,onAuthStateChanged} from "https://www.gstatic.com/firebasejs/13.4.0/firebase-auth.js";
+const FIREBASE_CONFIG={
+ apiKey:"AIzaSyBT2LrSh4pqR98xP11f1rwrKtPI4pdDW3w",authDomain:"smile-care-hospital.firebaseapp.com",projectId:"smile-care-hospital",
+ storageBucket:"smile-care-hospital.firebasestorage.app",messagingSenderId:"385702667343",appId:"1:385702667343:web:a588b14c54e3cf61d1363a",measurementId:"G-8H5GP4JNNG"};
+const app=initializeApp(FIREBASE_CONFIG),db=getFirestore(app),auth=getAuth(app);
+const $=i=>document.getElementById(i);const DASH='dashboard.html';
+let signup=false,busy=false;
+$('tg').onclick=e=>{e.preventDefault();signup=!signup;$('nmw').hidden=!signup;$('nmi').required=signup;$('sb').textContent=signup?'Create Account':'Sign In';$('tg').textContent=signup?'Back to Sign In':'Create new account';$('le').textContent='';$('pw').autocomplete=signup?'new-password':'current-password'};
+// ஏற்கெனவே உள்நுழைந்திருந்தால் நேரடியாக dashboard-க்கு (கணக்கு உருவாக்கும் போது staff document எழுதி முடியும் வரை காத்திருக்கும்)
+onAuthStateChanged(auth,u=>{if(u&&!busy)location.replace(DASH)});
+$('lf').onsubmit=async e=>{e.preventDefault();$('le').textContent='';$('le').className='msg err';$('sb').disabled=true;busy=true;
+ try{
+  if(signup){
+   if($('pw').value.length<6){$('le').textContent='கடவுச்சொல் குறைந்தது 6 எழுத்துகள் வேண்டும்';return}
+   const c=await createUserWithEmailAndPassword(auth,$('em').value.trim(),$('pw').value);
+   await setDoc(doc(db,'staff',c.user.uid),{name:$('nmi').value.trim(),email:c.user.email,role:'pending',createdAt:serverTimestamp()})
+  }else{await signInWithEmailAndPassword(auth,$('em').value.trim(),$('pw').value)}
+  location.replace(DASH);return
+ }catch(err){const c=err&&err.code;$('le').textContent=c==='auth/email-already-in-use'?'இந்த மின்னஞ்சலுக்கு ஏற்கெனவே கணக்கு உள்ளது – Sign In செய்யவும்':c==='auth/weak-password'?'கடவுச்சொல் பலவீனமானது':signup?'கணக்கு உருவாக்க முடியவில்லை':'உள்நுழைவு தோல்வி – மின்னஞ்சல்/கடவுச்சொல்லைச் சரிபார்க்கவும்'}
+ finally{busy=false;$('sb').disabled=false}};
+</script></body></html>

@@ -1,0 +1,32 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function isAdminEmail(){ return request.auth != null && request.auth.token.email == "zenvoacademy.courses@gmail.com"; }
+    function myRole(){ return exists(/databases/$(database)/documents/staff/$(request.auth.uid)) ? get(/databases/$(database)/documents/staff/$(request.auth.uid)).data.role : "none"; }
+    function role(){ return isAdminEmail() ? "admin" : myRole(); }
+    // staff() = அனுமதி பெற்ற ஊழியர் மட்டும் (role: pending / none என்றால் false)
+    function staff(){ return request.auth != null && role() in ["admin","receptionist","doctor"]; }
+    // staff/{uid} => { name, email, role: "pending" | "admin" | "receptionist" | "doctor", createdAt }
+    match /staff/{uid} {
+      allow read: if request.auth != null && (request.auth.uid == uid || role() == "admin");
+      // புதிய கணக்கு தன் சொந்த document-ஐ role "pending" ஆக மட்டுமே உருவாக்கலாம்
+      allow create: if request.auth != null && (
+        (request.auth.uid == uid
+          && request.resource.data.keys().hasOnly(['name','email','role','createdAt'])
+          && request.resource.data.role == 'pending')
+        || role() == "admin");
+      allow update, delete: if role() == "admin";
+    }
+    match /appointments/{id} {
+      // பொதுமக்கள் முன்பதிவு மட்டும் செய்யலாம்; படிக்க முடியாது
+      allow create: if request.resource.data.keys().hasOnly(['name','phone','email','service','date','time','message','status','createdAt'])
+        && request.resource.data.status == 'pending'
+        && request.resource.data.name is string && request.resource.data.name.size() < 80
+        && request.resource.data.phone is string && request.resource.data.phone.size() < 20
+        && (!('message' in request.resource.data) || request.resource.data.message.size() < 500);
+      allow read: if staff();                                   // admin, receptionist, doctor
+      allow update: if staff() && role() in ["admin","receptionist"];
+      allow delete: if staff() && role() == "admin";
+    }
+  }
+}
